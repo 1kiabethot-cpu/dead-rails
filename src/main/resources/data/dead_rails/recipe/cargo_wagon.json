@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "I I"
+  ],
+  "key": {
+    "P": "dead_rails:train_parts",
+    "C": "minecraft:chest",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "dead_rails:cargo_wagon",
+    "count": 1
+  }
+}
