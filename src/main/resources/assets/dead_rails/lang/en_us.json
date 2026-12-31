@@ -1,0 +1,11 @@
+{
+  "itemGroup.dead_rails.main": "DEAD RAILS — LAST TRAIN",
+  "item.dead_rails.scrap_metal": "Scrap Metal",
+  "item.dead_rails.train_parts": "Train Parts",
+  "item.dead_rails.coal_briquette": "Coal Briquette",
+  "item.dead_rails.locomotive_core": "Locomotive Core",
+  "item.dead_rails.locomotive": "Locomotive",
+  "item.dead_rails.cargo_wagon": "Cargo Wagon",
+  "entity.dead_rails.locomotive": "Locomotive",
+  "entity.dead_rails.cargo_wagon": "Cargo Wagon"
+}
