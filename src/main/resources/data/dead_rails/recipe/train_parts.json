@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SS",
+    "SI"
+  ],
+  "key": {
+    "S": "dead_rails:scrap_metal",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "dead_rails:train_parts",
+    "count": 2
+  }
+}
