@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    "PCP",
+    "I I"
+  ],
+  "key": {
+    "F": "minecraft:furnace",
+    "P": "dead_rails:train_parts",
+    "C": "dead_rails:locomotive_core",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "dead_rails:locomotive",
+    "count": 1
+  }
+}
