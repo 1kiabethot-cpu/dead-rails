@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "dead_rails",
+  "version": "${version}",
+  "name": "DEAD RAILS — LAST TRAIN",
+  "description": "Gather scrap, craft train components and prepare your first locomotive.",
+  "authors": ["DEAD RAILS Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["ua.deadrails.DeadRailsMod"], "client": ["ua.deadrails.DeadRailsClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
