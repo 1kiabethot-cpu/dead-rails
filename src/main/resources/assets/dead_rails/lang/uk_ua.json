@@ -1,0 +1,11 @@
+{
+  "itemGroup.dead_rails.main": "DEAD RAILS — LAST TRAIN",
+  "item.dead_rails.scrap_metal": "Металобрухт",
+  "item.dead_rails.train_parts": "Деталі потяга",
+  "item.dead_rails.coal_briquette": "Вугільний брикет",
+  "item.dead_rails.locomotive_core": "Серцевина локомотива",
+  "item.dead_rails.locomotive": "Паровоз",
+  "item.dead_rails.cargo_wagon": "Вантажний вагон",
+  "entity.dead_rails.locomotive": "Паровоз",
+  "entity.dead_rails.cargo_wagon": "Вантажний вагон"
+}
